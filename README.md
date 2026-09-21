@@ -47,3 +47,12 @@ Navegador
 ```
 
 El navegador propone una compra. El backend decide qué es válido. Mercado Pago informa; el backend verifica. La logística empieza después de establecer la verdad financiera.
+
+## Tomos históricos detallados
+
+- [Tomo II — Historia](TOMO-II-HISTORIA/README.md)
+- [Tomo III — Decisiones D/DEC](TOMO-III-DECISIONES/README.md)
+- [Tomo IV — Tareas T](TOMO-IV-TAREAS/README.md)
+- [Tomo V — Migraciones](TOMO-V-MIGRACIONES/README.md)
+- [Tomo VI — Prácticas](TOMO-VI-PRACTICA/README.md)
+- [Fuentes y método](FUENTES_Y_METODO.md)
